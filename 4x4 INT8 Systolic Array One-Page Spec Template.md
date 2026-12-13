@@ -1,6 +1,6 @@
 # 4x4 INT8 Systolic Array: Spec Template
 
-*Fill in every bracketed field before writing the golden model or RTL. Defaults are suggestions; change them, but record the change here first. Version: \[0.1\] | Date: \[YYYY-MM-DD\] | Author: \[name\]*
+*Fill in every bracketed field before writing the golden model or RTL. Defaults are suggestions; change them, but record the change here first. Version: \[0.1\] | Date: \[2026-12-13\] | Author: \[Matthew Ofina\]*
 
 ## 1. Purpose and scope
 
