@@ -64,7 +64,10 @@ Compute these yourself before trusting the model.
 | 1 | Identity matrix | B\[i\]\[j\] = 4i + j + 1 (1 to 16, row-major) | Equals B |
 | 2 | All ones | All ones | Every element 4 |
 | 3 | All -128 | All -128 | Every sum is 65536, so every element saturates to 32767 |
-| 4 | '''math\(\begin{bmatrix}1 & 2 & 0 & -1 \\0 & 1 & -2 & 3 \\2 & -1 & 1 & 0 \\-3 & 0 & 1 & 1\end{pmatrix}\)''' | \[your own\] | \[compute by hand\] |
+| 4 | ```math
+\(\begin{bmatrix} 1 & 2 & 3 & 4 \\ 5 & 6 & 7 & 8 \\ 9 & 10 & 11 & 12 \\ 13 & 14 & 15 & 16 \end{bmatrix}\)
+```
+ | \[your own\] | \[compute by hand\] |
 | 5 | \[your own: includes zeros and 127\] | \[your own\] | \[compute by hand\] |
 
 ## 8. Requirement IDs
